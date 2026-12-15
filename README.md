@@ -28,7 +28,7 @@ CBS StatLine API.
 
 ## Interactieve analyse
 
-[Bekijk de interactieve analyse](https://GEBRUIKERSNAAM.github.io/cbs-loonontwikkeling/)
+[Bekijk de interactieve analyse](https://impactful-data.github.io/cbs-loonontwikkeling/)
 
 ## Reproduceerbaarheid
 
